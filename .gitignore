@@ -1,0 +1,11 @@
+__pycache__/
+.env
+index.html
+index.html.tmp
+
+*.sqlite*
+dongnebom-source.zip
+population-cache.json
+population-cache.tmp
+
+.briefings/
